@@ -14,4 +14,5 @@ https://labeling.ucsd.edu/labelfeedback
 # References
 
 - Youtube series on ICA: https://www.youtube.com/watch?v=kWAjhXr7pT4
+- MNE-Python tutorial on what ICA does: https://mne.tools/stable/auto_tutorials/preprocessing/40_artifact_correction_ica.html
 - Paper on describing ICA labeling: https://www.sciencedirect.com/user/identity/landing?code=eFgBnbQRFvMiuQM9GZB2NY5u9xkxgVPU8G8B-POV&state=retryCounter%3D0%26csrfToken%3D8c6d35bd-a6ec-46c4-a63c-60abd4f59424%26idpPolicy%3Durn%253Acom%253Aelsevier%253Aidp%253Apolicy%253Aproduct%253Ainst_assoc%26returnUrl%3D%252Fscience%252Farticle%252Fpii%252FS0165027015000928%253Fvia%25253Dihub%26prompt%3Dnone%26cid%3Darp-0fb71bcf-a5b9-494d-98de-c59ed8faaf6e
