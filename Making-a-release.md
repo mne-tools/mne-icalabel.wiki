@@ -10,3 +10,12 @@ This is a very rough draft of how to make a release. Most likely generalizable t
 8. conda-forge recipe should automatically upload new conda-forge recipe
 9. Make new PR to modify the `whats_new.rst` and move contents to `whats_new_previous.rst`
 10. Modify version to `v0.4dev0` if say previously released version was `v0.3`, and then merge PR
+
+Helpful commands:
+
+`python setup.py sdist bdist_wheel`
+
+
+`twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+
+`twine upload dist/*`
