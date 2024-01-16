@@ -5,9 +5,10 @@ This is a very rough draft of how to make a release. Most likely generalization 
   * Rename `doc/changes/latest.rst` to `0.6.rst`
   * In `doc/changes/index.rst`, remove `latest.rst` in favor of `0.6.rst`
   * Merge the changes
+* Build the documentation localy
 * Checkout the `gh-pages` branch
   * Rename `stable` to `0.5`
-  * Copy `dev` to `stable` (the `dev` folder will be overwritten later)
+  * Copy the build documentation to `stable` (the `dev` folder will be overwritten later)
   * Push the changes
 * Create a new release
   * Tag and title name is `v0.6.0`
